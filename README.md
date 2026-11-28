@@ -59,3 +59,22 @@ Grab the latest signed APK from the [Releases page](../../releases). Both `arm64
 ## 📄 License
 
 Open source under the [MIT License](LICENSE). Use it, fork it, improve it — just keep the license notice. 💚
+
+
+---
+
+## ðŸŒ™ Nightly: Nottify Knightly
+
+Want features before everyone else? **[Nottify Knightly](https://github.com/hanzeroe-lang/nottify-knightly)** is the nightly channel.
+
+- ðŸ§ª New features land in Knightly **first**, then come to stable once proven.
+- ðŸ“± It's a **separate app** (`com.hanzeroe.nottify.knightly`), so you can install it next to stable Nottify and use both.
+- ðŸ”„ Each channel has its own Releases and in-app updates.
+- ðŸ§± Both come from the **same source**. A Knightly build can be promoted to stable by rebuilding the same commit without the nightly flag â€” no manual copy of changes.
+
+Get it here: https://github.com/hanzeroe-lang/nottify-knightly/releases
+
+Build a nightly locally with:
+```bash
+./gradlew :app:assembleProdRelease -Pnightly=true
+```
