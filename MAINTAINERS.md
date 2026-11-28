@@ -1,10 +1,10 @@
 # Maintainers
 
-This document lists the maintainers responsible for Kisetsu.
+This document lists the maintainers responsible for Nottify.
 
 | Maintainer | GitHub | Responsibilities |
 |---|---|---|
-| Kisetsu maintainer | [@horrockstom26](https://github.com/horrockstom26) | Project direction, core architecture, release management, and PR reviews |
+| Nottify maintainer | [@hanzeroe-lang](https://github.com/hanzeroe-lang) | Project direction, core architecture, release management, and PR reviews |
 
 ## Responsibilities
 
@@ -15,6 +15,7 @@ Maintainers oversee project direction, repository maintenance, review and mergin
 This list is automatically generated from GitHub repository contributor data.
 
 <!-- BEGIN CONTRIBUTORS -->
+- [@Baraka-kileo](https://github.com/Baraka-kileo) - collaborator, author of M.E.T.H
 - [@kushagrasinghx](https://github.com/kushagrasinghx)
 - [@Galaxyyss](https://github.com/Galaxyyss)
 - [@OreoMuncher47](https://github.com/OreoMuncher47)
@@ -26,7 +27,6 @@ This list is automatically generated from GitHub repository contributor data.
 - [@itsmeadarsh2008](https://github.com/itsmeadarsh2008)
 - [@kmmiio99o](https://github.com/kmmiio99o)
 - [@hongducdev](https://github.com/hongducdev)
-- [@claude](https://github.com/claude)
 - [@AbhiTheModder](https://github.com/AbhiTheModder)
 - [@byburak3525](https://github.com/byburak3525)
 - [@tadikwa](https://github.com/tadikwa)
