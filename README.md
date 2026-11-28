@@ -45,12 +45,6 @@ Grab the latest signed APK from the [Releases page](../../releases). Both `arm64
 
 ---
 
-## 🤝 Collaboration
-
-Developed with **[Baraka-kileo](https://github.com/Baraka-kileo)**, who also builds **M.E.T.H** — https://github.com/Baraka-kileo/meth-releases
-
----
-
 ## 🛠️ Building from source
 
 1. Open the project in **Android Studio** (Hedgehog or newer), or build from the command line
