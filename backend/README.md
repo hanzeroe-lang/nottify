@@ -1,4 +1,4 @@
-# BitChord — Listen Together
+# Nottify — Listen Together
 
 The party server behind **Listen together**: create a six-character code, share
 it, and up to five signed-in devices listen to the same thing at the same time.
@@ -348,3 +348,25 @@ main.go               REST routes, the socket loop, the heartbeat ticker
 main_test.go          REST endpoints and WebSocket integration tests
 party/party_test.go   Capacity limits, queue limits, delta moves, step
 ```
+
+
+## Host it yourself for free
+
+The whole server is here in `backend/`. The cheapest setup is a free Render web service:
+
+1. Push this repository to GitHub (already public at `hanzeroe-lang/nottify`).
+2. Create a free account at https://render.com and connect your GitHub.
+3. **New â†’ Web Service** â†’ select `hanzeroe-lang/nottify`.
+4. Settings:
+   - **Root Directory:** `backend`
+   - **Runtime:** Go
+   - **Build Command:** `go build -o server .`
+   - **Start Command:** `./server`
+   - **Health Check Path:** `/healthz`
+   - **Plan:** Free
+   - **Region:** closest to your listeners
+   - **Instances:** 1 (party state lives in memory)
+5. Add the env vars from `render.yaml`. Set `JAM_PUBLIC_ORIGIN` to the URL Render gives you, e.g. `https://nottify-listen-together.onrender.com`.
+6. In the app: **Settings â†’ Listen Together â†’ Use your own server**, paste that URL, and check it says Online. Everyone in a party must use the same server.
+
+Free Render services sleep after ~15 minutes of no traffic; the first join after a sleep can take a few seconds. The included `keepalive` GitHub Action pings `/healthz` regularly to reduce that (add a repo secret called `JAM_URL` with your Render URL).
