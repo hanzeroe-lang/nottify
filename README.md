@@ -6,7 +6,7 @@
 
 Welcome to **Nottify** — an independent, open-source Android music player built around two things we care about deeply: **sound quality** and **UI richness**. 🎶 The goal is a polished, bug-free listening experience that feels great to use and sounds even better to hear.
 
-> 🟢 **Open source** · 🎚️ **Lossless audio** · 🧊 **Liquid-glass UI** · 🤝 **Built with the community**
+> 🟢 **Open source** · 🎚️ **Lossless audio** · 🎨 **Modern custom UI** · 🤝 **Built with the community**
 
 ---
 
